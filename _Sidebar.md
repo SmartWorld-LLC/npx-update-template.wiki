@@ -1,0 +1,2 @@
+[![NPM version](https://img.shields.io/npm/v/@smartworld.team/npx-update-template.svg?style=flat)](https://npmjs.org/package/@smartworld.team/npx-update-template)
+[![NPM downloads](https://img.shields.io/npm/dm/@smartworld.team/npx-update-template.svg?style=flat)](https://npmjs.org/package/@smartworld.team/npx-update-template)
